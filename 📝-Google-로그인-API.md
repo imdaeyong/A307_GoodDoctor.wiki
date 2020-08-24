@@ -31,7 +31,7 @@ npm install vue-google-oauth2
 ```
 // 구글로그인 등록
 import GAuth from 'vue-google-oauth2'
-Vue.use(GAuth, {clientId: '368553140660-aod20dbfaf14omsnvvpbcr8mugkao6uf.apps.googleusercontent.com',
+Vue.use(GAuth, {clientId: '----------------------------------------',
  scope: 'profile email https://www.googleapis.com/auth/plus.login'})
 ```
 
